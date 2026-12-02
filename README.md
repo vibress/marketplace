@@ -24,3 +24,7 @@ No download URL, package name, install command or compatibility claim is adverti
 ## License
 
 Proposed MIT license: see [LICENSE.proposed](LICENSE.proposed). Adoption and publication require the repository owner's decision.
+
+## Review-only extension index
+
+See [index and marketplace gates](docs/INDEX.md). The [source index](index/sources.json) references exact review snapshots, not installable products.
