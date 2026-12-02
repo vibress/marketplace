@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "mode": "review-only",
+  "sources": [
+    {
+      "kind": "themes",
+      "repository": "vibress/themes",
+      "revision": "e994421c2919de58052222491d5e39adbb02f08a",
+      "path": "catalog/themes.json",
+      "gitBlob": "bb328df042442fc222690d5d2f7368857fe9e0b1"
+    },
+    {
+      "kind": "plugins",
+      "repository": "vibress/plugins",
+      "revision": "45aee1fe6744f6cc9eb8bf0f6f72166b757cfc15",
+      "path": "catalog/plugins.json",
+      "gitBlob": "06ef3f37a01106266408763651ae42dc06a627b0"
+    }
+  ]
+}
